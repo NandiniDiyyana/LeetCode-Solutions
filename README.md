@@ -15,6 +15,7 @@
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0633-sum-of-square-numbers](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0633-sum-of-square-numbers) |
 | [0908-smallest-range-i](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0908-smallest-range-i) |
 | [0910-smallest-range-ii](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0910-smallest-range-ii) |
@@ -23,6 +24,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0633-sum-of-square-numbers](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0633-sum-of-square-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Array
@@ -85,4 +87,8 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
