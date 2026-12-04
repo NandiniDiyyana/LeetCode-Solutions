@@ -18,6 +18,7 @@
 | ------- |
 | [0066-plus-one](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0069-sqrtx) |
+| [0231-power-of-two](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0633-sum-of-square-numbers](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0633-sum-of-square-numbers) |
 | [0908-smallest-range-i](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0908-smallest-range-i) |
 | [0910-smallest-range-ii](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0910-smallest-range-ii) |
@@ -95,4 +96,12 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0069-sqrtx) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0231-power-of-two) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
