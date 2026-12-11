@@ -7,6 +7,7 @@
 | [0027-remove-element](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0633-sum-of-square-numbers](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0633-sum-of-square-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## String
@@ -30,6 +31,7 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0069-sqrtx) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0633-sum-of-square-numbers](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0633-sum-of-square-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Array
@@ -42,6 +44,7 @@
 | [0219-contains-duplicate-ii](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0239-sliding-window-maximum](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0283-move-zeroes) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0867-transpose-matrix](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0867-transpose-matrix) |
 | [0908-smallest-range-i](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0908-smallest-range-i) |
 | [0910-smallest-range-ii](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0910-smallest-range-ii) |
@@ -56,11 +59,13 @@
 | ------- |
 | [0217-contains-duplicate](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [2295-replace-elements-in-an-array](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Sorting
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0910-smallest-range-ii](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0910-smallest-range-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Sliding Window
