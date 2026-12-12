@@ -14,6 +14,7 @@
 |  |
 | ------- |
 | [0345-reverse-vowels-of-a-string](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
+| [2788-split-strings-by-separator](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/2788-split-strings-by-separator) |
 ## Math
 |  |
 | ------- |
@@ -51,6 +52,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1572-matrix-diagonal-sum](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/1572-matrix-diagonal-sum) |
 | [2295-replace-elements-in-an-array](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
+| [2788-split-strings-by-separator](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/2788-split-strings-by-separator) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3379-transformed-array](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/3379-transformed-array) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
