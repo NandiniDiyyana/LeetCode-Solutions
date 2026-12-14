@@ -46,6 +46,7 @@
 | [0239-sliding-window-maximum](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0485-max-consecutive-ones](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0485-max-consecutive-ones) |
 | [0867-transpose-matrix](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0867-transpose-matrix) |
 | [0908-smallest-range-i](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0908-smallest-range-i) |
 | [0910-smallest-range-ii](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0910-smallest-range-ii) |
