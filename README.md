@@ -9,6 +9,7 @@
 | [0283-move-zeroes](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0392-is-subsequence](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0633-sum-of-square-numbers](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0633-sum-of-square-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -17,6 +18,7 @@
 |  |
 | ------- |
 | [0345-reverse-vowels-of-a-string](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [2788-split-strings-by-separator](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/2788-split-strings-by-separator) |
 | [3884-first-matching-character-from-both-ends](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
@@ -146,4 +148,8 @@
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
