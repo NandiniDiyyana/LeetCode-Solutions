@@ -76,6 +76,7 @@
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3379-transformed-array](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/3379-transformed-array) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -86,6 +87,7 @@
 | [0645-set-mismatch](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2295-replace-elements-in-an-array](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -97,6 +99,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3842-toggle-light-bulbs](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Sliding Window
 |  |
 | ------- |
@@ -114,6 +117,7 @@
 | [1929-concatenation-of-array](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3379-transformed-array](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/3379-transformed-array) |
+| [3842-toggle-light-bulbs](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
