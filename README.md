@@ -22,6 +22,7 @@
 | [0392-is-subsequence](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [2788-split-strings-by-separator](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/2788-split-strings-by-separator) |
 | [3884-first-matching-character-from-both-ends](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -35,6 +36,7 @@
 | [0908-smallest-range-i](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0908-smallest-range-i) |
 | [0910-smallest-range-ii](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0910-smallest-range-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -118,6 +120,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3379-transformed-array](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/3379-transformed-array) |
 | [3842-toggle-light-bulbs](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
