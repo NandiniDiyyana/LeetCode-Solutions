@@ -51,6 +51,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0066-plus-one) |
@@ -84,6 +85,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
