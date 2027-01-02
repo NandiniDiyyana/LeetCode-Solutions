@@ -22,6 +22,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0917-reverse-only-letters](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0917-reverse-only-letters) |
+| [1796-second-largest-digit-in-a-string](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2788-split-strings-by-separator](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/2788-split-strings-by-separator) |
 | [3884-first-matching-character-from-both-ends](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
@@ -92,6 +93,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/NandiniDiyyana/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
